@@ -1,4 +1,4 @@
-# 《拿破仑：全面战争》全量中文汉化包 (v2.2)
+# 《拿破仑：全面战争》全量中文汉化包 (v2.3)
 
 [English](README.md) · **简体中文**
 
@@ -27,13 +27,13 @@
 - **全游戏文本覆盖**：覆盖 `text\ui.loc`（2,820 行）与 `text\localisation.loc`（33,030 行），包含菜单、按钮、加载界面提示与历史名言、过场独白、历史会战演讲、外交辞令、任务简报、兵种/建筑/科技百科、13,945 条按国籍源语转写的人名以及 2,246 条舰名（旧存档可直接显示中文将领名）。
 - **免改脚本自动挂载（`PFH0 type=4`）**：采用 Movie 自动挂载格式与严格 ASCII 排序索引，在引擎初始化字符串表前即完成加载，确保加载界面名言、战前横幅、城市名与退出弹窗全部生效，无需修改 `user.script.txt`。
 - **全套 74 个华文中宋字库**：完整覆盖全部汉字、标点、数字及欧文重音字母，引号统一采用半角直引号以保证对齐。
-- **史学考据与兵种定稿**：法军 *Voltigeurs* 统一译为「散兵」，西班牙旗舰 *Santísima Trinidad* 定为「圣特立达尼号」，以及「短重炮护卫舰」「臼炮船」「蓝衫近卫骑兵」「轻巡防舰」「近卫步兵炮」「苏丹亲兵」「边防轻步兵」等玩家确认译名；全量 2,246 条舰名均规范补齐「号」后缀。
+- **全战官方风格对齐与错配精修**：战斗结算评级对齐《全面战争：战锤3》/《三国》官方中文四字评价（`史诗大捷`、`酣畅大胜`、`略处上风`、`血战险胜`、`血战惜败`、`略处下风`、`悲惨失败`、`一败涂地`）；全面修正跨表耦合导致的建筑/头衔/外交/月份/界面错配（`枪匠作坊`、`博士`、`宗主国`、`8月`、`损失`、`海军部长`、`宰相`/`大法官`等）；保留玩家确认译名（`散兵`、`圣特立达尼号`、`短重炮护卫舰`、`臼炮船`、`蓝衫近卫骑兵`、`轻巡防舰`）与全量 2,246 条舰名「号」后缀。
 - **纯净兼容**：包内仅含 `font\` 与 `text\`（零 `db\` 数值改动），不影响其他兵种平衡 Mod。
 
 ## 三步安装
 
 1. **保持 Steam 语言为 English**：在 Steam 库右键《拿破仑：全面战争》→ 属性 → 语言选择 **English**，并完全退出游戏。
-2. **下载并完整解压** 最新压缩包：[Napoleon_TW_CN_Mod_v2.2.zip](https://github.com/YW-Ma/Napoleon-Total-War-CN-Mod/releases/download/v2.2/Napoleon_TW_CN_Mod_v2.2.zip)。
+2. **下载并完整解压** 最新压缩包：[Napoleon_TW_CN_Mod_v2.3.zip](https://github.com/YW-Ma/Napoleon-Total-War-CN-Mod/releases/download/v2.3/Napoleon_TW_CN_Mod_v2.3.zip)。
 3. **双击运行 `安装汉化.bat`**（或手动将 `ntw_cn_mod.pack` 放入 `<Steam库>\steamapps\common\Napoleon Total War\data\`），启动游戏即可！
 
 如需卸载，双击 `卸载汉化.bat` 或直接删除 `data\ntw_cn_mod.pack`。
@@ -42,7 +42,7 @@
 
 | 版本 | 字号规格 | 适用屏幕 | 下载 |
 |---|---|---|---|
-| **标准字号版（`v2.2`）** | 标准 1.0× | 1080p / 2K / 4K 通用 | [Napoleon_TW_CN_Mod_v2.2.zip](https://github.com/YW-Ma/Napoleon-Total-War-CN-Mod/releases/download/v2.2/Napoleon_TW_CN_Mod_v2.2.zip)（约 53 MB） |
+| **标准字号版（`v2.3`）** | 标准 1.0× | 1080p / 2K / 4K 通用 | [Napoleon_TW_CN_Mod_v2.3.zip](https://github.com/YW-Ma/Napoleon-Total-War-CN-Mod/releases/download/v2.3/Napoleon_TW_CN_Mod_v2.3.zip)（约 53 MB） |
 
 历史版本请前往 [Releases 页面](https://github.com/YW-Ma/Napoleon-Total-War-CN-Mod/releases) 查看。
 

@@ -1,4 +1,4 @@
-# Napoleon: Total War — Simplified Chinese Localization (v2.2)
+# Napoleon: Total War — Simplified Chinese Localization (v2.3)
 
 **English** · [简体中文](README.zh-CN.md)
 
@@ -27,13 +27,13 @@ A complete Simplified Chinese localization pack for the Steam version of *Napole
 - **Full-game coverage**: Translates `text\ui.loc` (2,820 rows) and `text\localisation.loc` (33,030 rows) — menus, loading tips, historical quotes, campaign events, diplomacy, mission briefings, subtitles, battle scripts, unit/building/tech encyclopedias, 13,945 character names, and 2,246 warship names (including existing saved games).
 - **Early-boot Movie pack (`PFH0 type=4`)**: Loads before the game initializes its string table, so loading-screen quotes, city names, generals, and quit dialogs all appear in Chinese without editing `user.script.txt`.
 - **74 baked STZhongsong bitmap fonts**: Full glyph coverage for all Chinese text, punctuation, numbers, and European diacritics.
-- **Confirmed military & naval terminology**: Uses community-reviewed Chinese names for common land units, artillery, and ships (such as `散兵` for Voltigeurs, `圣特立达尼号` for *Santísima Trinidad*, `短重炮护卫舰`, `臼炮船`, `蓝衫近卫骑兵`, and `轻巡防舰`).
+- **Official *Total War* phrasing & precision polish**: Uses classic 4-character battle outcome banners aligned with official Simplified Chinese *Total War* releases (`史诗大捷`, `酣畅大胜`, `略处上风`, `血战险胜`, `血战惜败`, `略处下风`, `悲惨失败`, `一败涂地`), alongside community-reviewed unit/ship names (`散兵`, `圣特立达尼号`, `短重炮护卫舰`, `臼炮船`, `蓝衫近卫骑兵`, `轻巡防舰`) and fixed cross-table labels (`枪匠作坊`, `博士`, `宗主国`, `8月`, `损失`).
 - **Compatible with gameplay mods**: Contains only `font\` and `text\` files (zero `db\` tables).
 
 ## How to Install
 
 1. **Keep Steam language set to English**: Right-click *Napoleon: Total War* in Steam → *Properties* → *General / Language* → **English**. Close the game completely.
-2. **Download and extract** `Napoleon_TW_CN_Mod_v2.2.zip` from the [latest release](https://github.com/YW-Ma/Napoleon-Total-War-CN-Mod/releases/latest).
+2. **Download and extract** `Napoleon_TW_CN_Mod_v2.3.zip` from the [latest release](https://github.com/YW-Ma/Napoleon-Total-War-CN-Mod/releases/latest).
 3. **Run `安装汉化.bat`** (or manually copy `ntw_cn_mod.pack` into `<SteamLibrary>\steamapps\common\Napoleon Total War\data\`). Launch the game!
 
 To uninstall, run `卸载汉化.bat` or delete `data\ntw_cn_mod.pack`.
@@ -42,7 +42,7 @@ To uninstall, run `卸载汉化.bat` or delete `data\ntw_cn_mod.pack`.
 
 | Package | Font Size | Recommended For | Download |
 |---|---|---|---|
-| **Standard Edition (`v2.2`)** | Standard (1.0×) | 1080p / 2K / 4K (all screens) | [Napoleon_TW_CN_Mod_v2.2.zip](https://github.com/YW-Ma/Napoleon-Total-War-CN-Mod/releases/download/v2.2/Napoleon_TW_CN_Mod_v2.2.zip) |
+| **Standard Edition (`v2.3`)** | Standard (1.0×) | 1080p / 2K / 4K (all screens) | [Napoleon_TW_CN_Mod_v2.3.zip](https://github.com/YW-Ma/Napoleon-Total-War-CN-Mod/releases/download/v2.3/Napoleon_TW_CN_Mod_v2.3.zip) |
 
 ## FAQ
 
